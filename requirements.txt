@@ -1,0 +1,19 @@
+# ─── Core ML ───
+numpy
+pandas
+scikit-learn
+joblib
+
+# ─── Deep Learning (pick one based on environment) ───
+# Kaggle (Python 3.10):
+#   tensorflow
+# Local (Python 3.14+):
+#   torch
+
+# ─── Data Handling ───
+h5py
+gdown
+
+# ─── Visualization ───
+matplotlib
+seaborn

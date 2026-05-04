@@ -1,0 +1,37 @@
+# ─── Data Files (too large for GitHub — download via download_data.py) ───
+dataset/
+*.hdf5
+*.h5
+*.zip
+
+# ─── Generated Artifacts (produced during training) ───
+best_model.pt
+vuln_detector_ann.h5
+tfidf_vectorizer.pkl
+confusion_matrix.png
+training_curves.png
+
+# ─── Python Cache ───
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# ─── Jupyter Notebook Checkpoints ───
+.ipynb_checkpoints/
+
+# ─── OS Files ───
+.DS_Store
+Thumbs.db
+
+# ─── IDE ───
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ─── Virtual Environments ───
+venv/
+env/
+.env/
